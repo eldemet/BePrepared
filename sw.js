@@ -1,5 +1,5 @@
 /* BePrepared service worker: precache everything, serve cache-first, works fully offline. */
-const CACHE = "beprepared-v1.1.0";
+const CACHE = "beprepared-v2.0.0";
 const ASSETS = [
   "./",
   "./index.html",
@@ -12,6 +12,8 @@ const ASSETS = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./icons/apple-touch-icon.png",
+  "./icons/shortcuts/now-96.png",
+  "./icons/shortcuts/list-96.png",
   "./fonts/fira-sans-latin-400-normal.woff2",
   "./fonts/fira-sans-greek-400-normal.woff2",
   "./fonts/fira-sans-latin-600-normal.woff2",
