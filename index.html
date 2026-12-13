@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BePrepared</title>
+  <meta name="claude:search" content="BePrepared is an offline, bilingual English and Greek household emergency preparedness app for Europe. People read short guides on food, water, warnings, sheltering indoors, drones and civil defence shelters, tick off a 72-hour supplies checklist and calculate water needs. It looks like a laminated field card: grey-green paper, slate text, hi-vis amber for act-now steps and red for 112.">
+  <meta name="description" content="Offline guide to household preparedness for crises and emergencies in Europe, in English and Greek. Adapted from the Finnish Ministry of the Interior's guide (CC BY-SA 4.0).">
+  <meta name="theme-color" content="#EEF2EF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1A21" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="BePrepared">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fira-sans-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="brand" href="#guide" aria-label="BePrepared">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#13232E"/>
+        <g fill="none" stroke="#FFB000" stroke-width="6" stroke-linecap="round"><path d="M36.05 12.93 A19.5 19.5 0 0 1 50.55 38.03"/><path d="M46.49 45.05 A19.5 19.5 0 0 1 17.51 45.05"/><path d="M13.45 38.03 A19.5 19.5 0 0 1 27.95 12.93"/></g>
+        <path d="M23.5 32.5l6 6 11-12" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <b>BePrepared</b>
+    </a>
+    <span class="status" id="status" role="status" hidden></span>
+    <div class="lang" role="group" id="lang-group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN<span class="sr-only"> English</span></button>
+      <button type="button" data-lang="el" lang="el" aria-pressed="false">ΕΛ<span class="sr-only"> Ελληνικά</span></button>
+    </div>
+  </header>
+
+  <div class="netbar" id="netbar" hidden></div>
+
+  <nav class="tabs" id="tabs" aria-label="Main navigation"></nav>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <p>BePrepared needs JavaScript to run. The original guide is at <a href="https://suomi.fi/preparedness">suomi.fi/preparedness</a>.</p>
+    </noscript>
+  </main>
+
+  <footer class="foot" id="foot"></footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <div class="sr-only" id="sr-live" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
